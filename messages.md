@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-11-29
+- Micah 6:8
+  - He has told you, O man, what is good; and what does the LORD require of you but to do justice, and to love kindness, and to walk humbly with your God?
 ## 2026-11-28
 - Psalm 37:4
   - Delight yourself in the LORD, and he will give you the desires of your heart.
