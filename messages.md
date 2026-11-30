@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-11-30
+- 2 Corinthians 4:16-18
+  - So we do not lose heart. Though our outer self is wasting away, our inner self is being renewed day by day. For this light momentary affliction is preparing for us an eternal weight of glory beyond all comparison, as we look not to the things that are seen but to the things that are unseen.
 ## 2026-11-29
 - Micah 6:8
   - He has told you, O man, what is good; and what does the LORD require of you but to do justice, and to love kindness, and to walk humbly with your God?
