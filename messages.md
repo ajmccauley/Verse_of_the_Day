@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-01
+- Matthew 5:16
+  - In the same way, let your light shine before others, so that they may see your good works and give glory to your Father who is in heaven.
 ## 2026-11-30
 - 2 Corinthians 4:16-18
   - So we do not lose heart. Though our outer self is wasting away, our inner self is being renewed day by day. For this light momentary affliction is preparing for us an eternal weight of glory beyond all comparison, as we look not to the things that are seen but to the things that are unseen.
