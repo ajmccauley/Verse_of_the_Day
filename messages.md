@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-02
+- Romans 12:2
+  - Do not be conformed to this world, but be transformed by the renewal of your mind, that by testing you may discern what is the will of God, what is good and acceptable and perfect.
 ## 2026-12-01
 - Matthew 5:16
   - In the same way, let your light shine before others, so that they may see your good works and give glory to your Father who is in heaven.
