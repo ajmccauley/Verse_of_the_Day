@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-03
+- Matthew 6:34
+  - Therefore do not be anxious about tomorrow, for tomorrow will be anxious for itself. Sufficient for the day is its own trouble.
 ## 2026-12-02
 - Romans 12:2
   - Do not be conformed to this world, but be transformed by the renewal of your mind, that by testing you may discern what is the will of God, what is good and acceptable and perfect.
