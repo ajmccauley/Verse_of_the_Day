@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-04
+- Psalm 30:5
+  - For his anger is but for a moment, and his favor is for a lifetime. Weeping may tarry for the night, but joy comes with the morning.
 ## 2026-12-03
 - Matthew 6:34
   - Therefore do not be anxious about tomorrow, for tomorrow will be anxious for itself. Sufficient for the day is its own trouble.
