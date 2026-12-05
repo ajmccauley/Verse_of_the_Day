@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-05
+- Psalm 139:13-14
+  - For you formed my inward parts; you knitted me together in my mother's womb. I praise you, for I am fearfully and wonderfully made.
 ## 2026-12-04
 - Psalm 30:5
   - For his anger is but for a moment, and his favor is for a lifetime. Weeping may tarry for the night, but joy comes with the morning.
