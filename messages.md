@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-06
+- Ephesians 2:8-9
+  - For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast.
 ## 2026-12-05
 - Psalm 139:13-14
   - For you formed my inward parts; you knitted me together in my mother's womb. I praise you, for I am fearfully and wonderfully made.
