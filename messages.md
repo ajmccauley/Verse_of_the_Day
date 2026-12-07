@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-07
+- Psalm 42:11
+  - Why are you cast down, O my soul, and why are you in turmoil within me? Hope in God; for I shall again praise him, my salvation and my God.
 ## 2026-12-06
 - Ephesians 2:8-9
   - For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast.
