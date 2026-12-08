@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-08
+- Proverbs 17:17
+  - A friend loves at all times, and a brother is born for adversity.
 ## 2026-12-07
 - Psalm 42:11
   - Why are you cast down, O my soul, and why are you in turmoil within me? Hope in God; for I shall again praise him, my salvation and my God.
