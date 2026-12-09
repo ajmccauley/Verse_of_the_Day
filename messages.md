@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-09
+- Psalm 62:1-2
+  - For God alone my soul waits in silence; from him comes my salvation. He alone is my rock and my salvation, my fortress; I shall not be greatly shaken.
 ## 2026-12-08
 - Proverbs 17:17
   - A friend loves at all times, and a brother is born for adversity.
