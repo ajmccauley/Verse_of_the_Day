@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-10
+- Jeremiah 33:3
+  - Call to me and I will answer you, and will tell you great and hidden things that you have not known.
 ## 2026-12-09
 - Psalm 62:1-2
   - For God alone my soul waits in silence; from him comes my salvation. He alone is my rock and my salvation, my fortress; I shall not be greatly shaken.
