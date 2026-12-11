@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-11
+- 1 John 3:18
+  - Little children, let us not love in word or talk but in deed and in truth.
 ## 2026-12-10
 - Jeremiah 33:3
   - Call to me and I will answer you, and will tell you great and hidden things that you have not known.
