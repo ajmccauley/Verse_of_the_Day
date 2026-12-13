@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-13
+- Luke 2:14
+  - Glory to God in the highest, and on earth peace among those with whom he is pleased!
 ## 2026-12-12
 - Acts 1:8
   - But you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth.
