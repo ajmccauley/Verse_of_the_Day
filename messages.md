@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-14
+- Matthew 7:7
+  - Ask, and it will be given to you; seek, and you will find; knock, and it will be opened to you.
 ## 2026-12-13
 - Luke 2:14
   - Glory to God in the highest, and on earth peace among those with whom he is pleased!
