@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-16
+- Luke 2:10-11
+  - And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people. For unto you is born this day in the city of David a Savior, who is Christ the Lord.'
 ## 2026-12-15
 - Isaiah 9:6
   - For to us a child is born, to us a son is given; and the government shall be upon his shoulder, and his name shall be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.
