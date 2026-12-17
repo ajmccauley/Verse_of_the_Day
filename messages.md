@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-17
+- Nahum 1:7
+  - The LORD is good, a stronghold in the day of trouble; he knows those who take refuge in him.
 ## 2026-12-16
 - Luke 2:10-11
   - And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people. For unto you is born this day in the city of David a Savior, who is Christ the Lord.'
