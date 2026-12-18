@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-18
+- Matthew 1:23
+  - 'Behold, the virgin shall conceive and bear a son, and they shall call his name Immanuel' (which means, God with us).
 ## 2026-12-17
 - Nahum 1:7
   - The LORD is good, a stronghold in the day of trouble; he knows those who take refuge in him.
