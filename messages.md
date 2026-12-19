@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-19
+- Ephesians 2:10
+  - For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.
 ## 2026-12-18
 - Matthew 1:23
   - 'Behold, the virgin shall conceive and bear a son, and they shall call his name Immanuel' (which means, God with us).
