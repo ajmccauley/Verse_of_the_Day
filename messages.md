@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-20
+- Luke 2:11
+  - For unto you is born this day in the city of David a Savior, who is Christ the Lord.
 ## 2026-12-19
 - Ephesians 2:10
   - For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.
