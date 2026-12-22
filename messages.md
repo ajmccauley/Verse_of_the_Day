@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-22
+- Matthew 2:10
+  - When they saw the star, they rejoiced exceedingly with great joy.
 ## 2026-12-21
 - John 1:14
   - And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.
