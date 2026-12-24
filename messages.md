@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-24
+- John 1:9
+  - The true light, which gives light to everyone, was coming into the world.
 ## 2026-12-23
 - Luke 2:10
   - And the angel said to them, 'Fear not, for behold, I bring you good news of great joy that will be for all the people.'
