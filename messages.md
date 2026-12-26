@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-26
+- 2 Corinthians 5:17
+  - Therefore, if anyone is in Christ, he is a new creation. The old has passed away; behold, the new has come.
 ## 2026-12-25
 - 2 Corinthians 9:15
   - Thanks be to God for his inexpressible gift!
