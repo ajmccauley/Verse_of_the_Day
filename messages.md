@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-28
+- John 10:10
+  - I came that they may have life and have it abundantly.
 ## 2026-12-27
 - Psalm 95:6
   - Oh come, let us worship and bow down; let us kneel before the LORD, our Maker!
