@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-29
+- Psalm 23:4
+  - Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me; your rod and your staff, they comfort me.
 ## 2026-12-28
 - John 10:10
   - I came that they may have life and have it abundantly.
