@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-30
+- Psalm 145:18
+  - The LORD is near to all who call on him, to all who call on him in truth.
 ## 2026-12-29
 - Psalm 23:4
   - Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me; your rod and your staff, they comfort me.
