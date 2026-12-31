@@ -1,5 +1,8 @@
 # Message Log
 
+## 2026-12-31
+- Psalm 65:11
+  - You crown the year with your bounty; your wagon tracks overflow with abundance.
 ## 2026-12-30
 - Psalm 145:18
   - The LORD is near to all who call on him, to all who call on him in truth.
