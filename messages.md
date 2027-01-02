@@ -1,5 +1,8 @@
 # Message Log
 
+## 2027-01-02
+- Luke 6:31
+  - And as you wish that others would do to you, do so to them.
 ## 2027-01-01
 - Isaiah 43:19
   - Behold, I am doing a new thing; now it springs forth, do you not perceive it? I will make a way in the wilderness and rivers in the desert.
